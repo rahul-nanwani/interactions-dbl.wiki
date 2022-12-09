@@ -44,7 +44,7 @@ class UpdateCount(interactions.Extension):
             "top.gg": TOPGG_TOKEN,
             "discordbotlist.com": DBL_TOKEN
         }
-        DBLClient(self.bot, auth=auth)
+        DBLClient(bot=self.bot, auth=auth)
 
 
 def setup(client):
