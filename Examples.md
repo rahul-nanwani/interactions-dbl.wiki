@@ -21,7 +21,7 @@ if __name__ == '__main__':
             "top.gg": TOPGG_TOKEN,
             "discordbotlist.com": DBL_TOKEN
         }
-        DBLClient(bot, auth=auth)
+        DBLClient(bot=bot, auth=auth)
 
 
     bot.start()
