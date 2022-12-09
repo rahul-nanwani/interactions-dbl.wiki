@@ -15,3 +15,9 @@
 - `remove_auth`: Removes an authorisation token for the given list URL from botblock.org
   - `list_url`: (str) The URL of the list from botblock.org (without https:// or http://)
 - `post_count`: POST current server/guild count based on bot data
+
+# Exception Classes
+
+- EmptyResponse
+- RateLimited
+- RequestFailure
