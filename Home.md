@@ -16,5 +16,5 @@ Find the supported bot listings [here](https://botblock.org/lists).
 pip install interactions-dbl
 ```
 
-## Examples
-## Classes and Methods
+## [Examples](https://github.com/rahul-nanwani/interactions-dbl/wiki/Examples)
+## [Classes, Methods, and Exceptions](https://github.com/rahul-nanwani/interactions-dbl/wiki/Classes,-Methods,-and-Exceptions)
