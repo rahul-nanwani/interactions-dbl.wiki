@@ -2,8 +2,10 @@
 
 ## DBLClient
 
-### kwargs
+### arguments
 - `bot`: (interactions.Client) An instance of a discord-py-interactions Client object
+
+### kwargs
 - `auth`: (dict) List URL as key and the Token as the value
 - `interval`: [Default: `1800`] (int) interval in seconds between each auto posting of guild count
 - `auto_post`: [Default: `True`] (bool) Set auto posting
